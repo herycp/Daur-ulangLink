@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       old_domain:
-        description: 'Domain lama yang ingin diganti (contoh: pelzunoq.xyz)'
+        description: 'Domain lama yang ingin diganti (contoh: wixoranu.xyz)'
         required: true
-        default: 'pelzunoq.xyz'
+        default: 'wixoranu.xyz'
       new_domain:
-        description: 'Domain baru pengganti (contoh: pelzunoq.xyz)'
+        description: 'Domain baru pengganti (contoh: wixoranu.xyz)'
         required: true
 
 jobs:
